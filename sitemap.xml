@@ -2,19 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://insight.public.re.kr/archives/2026/08/</loc>
-    <lastmod>2026-08-06T08:58:00+09:00</lastmod>
+    <loc>https://insight.public.re.kr/archives/2026/12/</loc>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/archives/</loc>
-    <lastmod>2026-08-06T08:58:00+09:00</lastmod>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
+  </url><url>
+    <loc>https://insight.public.re.kr/tags/fundamental/</loc>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/</loc>
-    <lastmod>2026-08-06T08:58:00+09:00</lastmod>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/note/</loc>
-    <lastmod>2026-08-06T08:58:00+09:00</lastmod>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
+  </url><url>
+    <loc>https://insight.public.re.kr/note/r-computing-introduction-summary/</loc>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/tags/</loc>
+    <lastmod>2026-12-30T22:49:57+09:00</lastmod>
+  </url><url>
+    <loc>https://insight.public.re.kr/archives/2026/08/</loc>
     <lastmod>2026-08-06T08:58:00+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/tags/writing/</loc>
@@ -53,14 +62,11 @@
     <loc>https://insight.public.re.kr/guide/google-analytics-setting-guide/</loc>
     <lastmod>2026-06-28T22:13:46+09:00</lastmod>
   </url><url>
-    <loc>https://insight.public.re.kr/tags/data-science/</loc>
+    <loc>https://insight.public.re.kr/tags/statistics/</loc>
     <lastmod>2026-06-25T14:32:26+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/note/naked-statistics-presented-examples/</loc>
     <lastmod>2026-06-25T14:32:26+09:00</lastmod>
-  </url><url>
-    <loc>https://insight.public.re.kr/tags/fundamental/</loc>
-    <lastmod>2026-06-10T15:58:37+09:00</lastmod>
   </url><url>
     <loc>https://insight.public.re.kr/note/probability-statistics-fundamental-summary/</loc>
     <lastmod>2026-06-10T15:58:37+09:00</lastmod>

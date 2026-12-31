@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>2026/12 on Insight of Public.re.kr</title>
+    <link>https://insight.public.re.kr/archives/2026/12/</link>
+    <description>Recent content in 2026/12 on Insight of Public.re.kr</description>
+    <generator>Hugo</generator>
+    <language>ko-KR</language>
+    <lastBuildDate>Wed, 30 Dec 2026 22:49:57 +0900</lastBuildDate>
+    <atom:link href="https://insight.public.re.kr/archives/2026/12/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>R 컴퓨팅</title>
+      <link>https://insight.public.re.kr/note/r-computing-introduction-summary/</link>
+      <pubDate>Wed, 30 Dec 2026 22:49:57 +0900</pubDate>
+      <guid>https://insight.public.re.kr/note/r-computing-introduction-summary/</guid>
+      <description>&lt;h2 id=&#34;제1장-입문&#34;&gt;제1장 입문&lt;/h2&gt;&#xA;&lt;h3 id=&#34;11-설치-및-실행&#34;&gt;1.1. 설치 및 실행&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;winget package id&#xA;&lt;ul&gt;&#xA;&lt;li&gt;RProject.R&lt;/li&gt;&#xA;&lt;li&gt;Posit.RStudio&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;변수명 규칙&#xA;&lt;ul&gt;&#xA;&lt;li&gt;a&lt;del&gt;z, A&lt;/del&gt;Z, 0~9, 언더바(_)&lt;/li&gt;&#xA;&lt;li&gt;첫글자로 숫자와 언더바(_)는 불가&lt;/li&gt;&#xA;&lt;li&gt;대소문자 구분&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;12-기본활용&#34;&gt;1.2. 기본활용&lt;/h3&gt;&#xA;&lt;h2 id=&#34;참고자료&#34;&gt;【참고자료】&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;장영재·최상범·한승봉 | &lt;strong&gt;R 컴퓨팅&lt;/strong&gt; | 한국방송통신대학교출판문화원 | 2020&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>
